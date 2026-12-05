@@ -1,5 +1,5 @@
 const PAGES={
-home:{title:'Witaj w Kolonii Pasjonatów',desc:'Jedna społeczność, wiele zainteresowań. Poznaj nas, sprawdź co się dzieje i znajdź swoje miejsce.',kicker:'MIEJSCE DLA TWOICH PASJI'},
+home:{title:'Kolonia Pasjonatów',desc:'Kolonia Pasjonatów to miejsce, w którym pasje łączą ludzi! Znajdziesz tu miłośników kolei, transportu, komunikacji miejskiej, piłki nożnej i gier.',kicker:'NASZA SPOŁECZNOŚĆ'},
 kalendarz:{title:'Kalendarz społeczności',desc:'Wszystkie ważne daty, spotkania i wydarzenia Kolonii Pasjonatów.',kicker:'BĄDŹ NA BIEŻĄCO'},
 historia:{title:'Historia społeczności',desc:'Poznaj najważniejsze etapy naszej wspólnej drogi.',kicker:'NASZA DROGA'},
 aktualnosci:{title:'Aktualności',desc:'Wiadomości, ogłoszenia i najnowsze informacje z życia społeczności.',kicker:'CO U NAS SŁYCHAĆ'},
